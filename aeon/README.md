@@ -14,7 +14,7 @@ bin/install-skill-pack specstream/search-web-skill --path aeon
 
 Then set up the key:
 
-1. Create a SpecStream API key under Agents & API at https://specstream.ai/workspace. New accounts start with $10 of credit.
+1. Create a SpecStream API key under Agents & API at https://specstream.ai/workspace. New accounts start with $2 of credit.
 2. Add it as the repository secret `SPECSTREAM_API_KEY`.
 3. Add `"SPECSTREAM_API_KEY":${{ toJSON(secrets.SPECSTREAM_API_KEY) }}` to the `ALL_SECRETS` blob in `.github/workflows/aeon.yml` and `.github/workflows/messages.yml`. Aeon injects only the keys named there.
 

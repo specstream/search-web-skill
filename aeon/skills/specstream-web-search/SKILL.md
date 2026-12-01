@@ -139,7 +139,7 @@ The call goes through `./secretcurl` with the `{SPECSTREAM_API_KEY}` placeholder
 
 ## Environment Variables
 
-- **`SPECSTREAM_API_KEY`** (required): SpecStream API key, sent as `Authorization: Bearer`. Create one under Agents & API at https://specstream.ai/workspace; a new account starts with $10 of credit. Without it the skill runs WebSearch only.
+- **`SPECSTREAM_API_KEY`** (required): SpecStream API key, sent as `Authorization: Bearer`. Create one under Agents & API at https://specstream.ai/workspace; a new account starts with $2 of credit. Without it the skill runs WebSearch only.
 
 ## Constraints
 

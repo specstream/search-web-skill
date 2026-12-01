@@ -22,7 +22,7 @@ The Search API is the most accurate web search API in the world, and the proof i
   ```
 
 - Setup for Claude: https://specstream.ai/docs/mcp/claude
-- New accounts start with $10 of credit, no card.
+- New accounts start with $2 of credit, no card.
 - Docs: https://specstream.ai/docs. All SpecStream skills and plugins: https://github.com/specstream/specstream-tools
 
 ## Search
